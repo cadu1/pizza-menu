@@ -1,5 +1,6 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client'
+import './index.css'
 
 const pizzaData = [
   {
@@ -56,9 +57,13 @@ function App() {
     )
 }
 
-const Header = () => (
-    <h1>Fast React Pizza Co.</h1>
-)
+const Header = () => {
+  // const style = {color:'red', fontSize:'48px', textTransform:'uppercase'};
+  return (
+    <header>
+    <h1 className='header'>Fast React Pizza Co.</h1>
+    </header>
+)}
 
 const Menu = () => (
   <>
@@ -72,7 +77,7 @@ const Footer = () => (
 )
 
 const Pizza = () => (
-    <div>
+    <div className='container'>
         <img src="pizzas/focaccia.jpg" alt="pizza" />
         <h2>Pizza</h2>
         <p>ingredients</p>
