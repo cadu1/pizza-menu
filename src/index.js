@@ -49,38 +49,40 @@ const pizzaData = [
 
 function App() {
     return (
-      <>
+      <div className='container'>
         <Header />
         <Menu />
         <Footer />
-      </>
+      </div>
     )
 }
 
 const Header = () => {
   // const style = {color:'red', fontSize:'48px', textTransform:'uppercase'};
   return (
-    <header>
-    <h1 className='header'>Fast React Pizza Co.</h1>
+    <header className='header'>
+      <h1>Fast React Pizza Co.</h1>
     </header>
 )}
 
 const Menu = () => (
-  <>
-    <h1>Our Menu</h1>
+  <main className='menu'>
+    <h2>Our Menu</h2>
     <Pizza />
-  </>
+    <Pizza />
+    <Pizza />
+  </main>
 )
 
 const Footer = () => (
-  <footer>{new Date().toLocaleDateString()}. We're currently open!</footer>
+  <footer className='footer'>{new Date().toLocaleDateString()}. We're currently open!</footer>
 )
 
 const Pizza = () => (
-    <div className='container'>
+    <div>
         <img src="pizzas/focaccia.jpg" alt="pizza" />
-        <h2>Pizza</h2>
-        <p>ingredients</p>
+        <h3>Pizza Spinach</h3>
+        <p>Tomato, mozarella, spinach, and ricotta cheese</p>
     </div>
 )
 
